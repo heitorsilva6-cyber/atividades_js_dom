@@ -2,12 +2,12 @@ function darkMode() {
     let element = document.body;
     let content = document.getElementById("darkModetext");
     element.className = "dark-mode";
-    content.innerHTML = "Tema escuro ATIVADO";
+    content.innerText = "Tema escuro ATIVADO";
 }
 
 function lightMode() {
     let element = document.body;
     let content = document.getElementById("darkModetext");
     element.className = "light-mode";
-    content.innerHTML = "Tema escuro DESATIVADO";
+    content.innerText = "Tema escuro DESATIVADO";
 }
